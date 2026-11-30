@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>unimpeded</title>
+<style>
+:root{--bg:#f5f7fa;--card:#fff;--fg:#172030;--muted:#5a6678;--line:#dfe5ee;--accent:#2f6db0}
+@media (prefers-color-scheme:dark){:root{--bg:#0f141c;--card:#181f2a;--fg:#e7edf5;--muted:#93a0b4;--line:#2a3340;--accent:#6ea8dc}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:880px;margin:0 auto;padding:48px 16px}
+h1{margin:0 0 6px;font-size:28px}
+p.lead{margin:0 0 32px;color:var(--muted);max-width:65ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card h2{margin:0 0 6px;font-size:19px;font-family:ui-monospace,Menlo,monospace}
+.card p{margin:0 0 14px;color:var(--muted);font-size:15px}
+a{color:var(--accent)}
+.links a{margin-right:14px;font-size:15px}
+</style>
+</head>
+<body>
+<main>
+  <h1>unimpeded</h1>
+  <p class="lead">Public nested-sampling chains for Bayesian model comparison and tension quantification in cosmology, and tools built on them.</p>
+  <div class="grid">
+    <section class="card">
+      <h2>unimpeded</h2>
+      <p>A public grid of nested-sampling and MCMC chains across cosmological models and datasets, with a Python library for loading them and computing tension statistics.</p>
+      <div class="links"><a href="https://github.com/handley-lab/unimpeded">GitHub</a></div>
+    </section>
+    <section class="card">
+      <h2>cosmocompare</h2>
+      <p>Bayesian model comparison by importance sampling of existing nested-sampling chains, including an interactive prior-sensitivity explorer.</p>
+      <div class="links"><a href="cosmocompare/">Prior-Sensitivity Explorer</a><a href="https://github.com/DilyOng/cosmocompare">GitHub</a></div>
+    </section>
+  </div>
+</main>
+</body>
+</html>
